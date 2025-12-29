@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pearl Anne B. Follero | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <a href="#home" class="nav-logo">
+      <h2 class="logo-text">⋆｡𖦹 °.🐚⋆❀˖°</h2>
+    </a>
+
+    <ul class="nav-menu">
+      <li><a href="#home" class="nav-link">HOME</a></li>
+      <li><a href="#about" class="nav-link">ABOUT</a></li>
+      <li><a href="#skills" class="nav-link">SKILLS</a></li>
+      <li><a href="#projects" class="nav-link">PROJECTS</a></li>
+      <li><a href="#contact" class="nav-link">CONTACT</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button id="theme-toggle">🌙</button>
+      <button class="menu-btn">☰</button>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero-section" id="home">
+  <div class="section-content">
+    <div class="hero-details">
+
+      <!-- PROFILE IMAGE SWIPER -->
+      <div class="profile-swiper swiper">
+        <div class="swiper-wrapper" id="profileSwiperWrapper">
+          <div class="swiper-slide">
+            <img src="images/light1.jpg" alt="Profile">
+          </div>
+          <div class="swiper-slide">
+            <img src="images/light2.jpg" alt="Profile">
+          </div>
+          <div class="swiper-slide">
+            <img src="images/light3.jpg" alt="Profile">
+          </div>
+        </div>
+
+        <!-- HERO NAVIGATION BUTTONS -->
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      </div>
+
+      <h1 class="title">Hi, I'm Anne!</h1>
+      <h3 class="subtitle">BSIT Student | Aspiring Web Developer</h3>
+      <blockquote>
+        “Do what you love, and do it with purpose.”
+      </blockquote>
+
+    </div>
+  </div>
+  </section>
+
+
+  <section class="about-section" id="about">
+  <h2 class="about-title">About Me</h2>
+  <p class="about-description">I am Pearl Anne Follero, 20 years old, a 2nd year BSIT student who lives in Brgy. North Ormoc City Leyte with an interest in web development and modern technologies. </p>
+
+  <div class="about-grid">
+    <!-- SLIDER -->
+    <div class="about-slider">
+
+      <div class="slide active">
+        <h3>🎓 Educational Background</h3>
+        <p>
+          ELEMENTARY: Ormoc City Central School (2011-2016)/<br>
+          Dr. AP Bañez Memorial Elementary School (2016-2017)<br>
+          JUNIOR HIGH SCHOOL: New Ormoc City National Highschool (2017-2018/2019-2021)/<br>
+          Pres. Sergio Osmeña Sr. National Highschool (2018-2019)<br>
+          SENIOR HIGH SCHOOL: Linao National High School (2022-2024)<br>
+          COLLEGE: Eastern Visayas State University - Ormoc Campus (2024-Present)<br>
+          I am currently a Bachelor of Science in Information Technology (BSIT)
+          student. I am learning the fundamentals of programming, web development,
+          and computer systems.
+        </p>
+      </div>
+
+      <div class="slide">
+        <h3>💻 Technical Interests</h3>
+        <p>
+          I am interested in learning web development, UI design, and eager to learn how
+          front-end and back-end technologies work together.
+        </p>
+      </div>
+
+      <div class="slide">
+        <h3>🎨 Hobbies & Personality</h3>
+        <p>
+          During my free time, I enjoy dancing, crocheting, sewing,
+          and listening to music. These hobbies help me stay creative and relaxed.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- SLIDER BUTTONS -->
+    <div class="slider-controls">
+      <button id="prevBtn">◀</button>
+      <button id="nextBtn">▶</button>
+    </div>
+
+  </div>
+</section>
+
+<section id="skills" class="skills-section">
+  <h2 class="section-title">My Skills</h2>
+
+  <div class="swiper skills-swiper">
+    <div class="swiper-wrapper">
+
+      <!-- Programming -->
+      <div class="swiper-slide skill-card">
+        <h3>💻 Programming</h3>
+        <ul class="skill-list">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript (Basic)</li>
+          <li>C</li>
+          <li>Python (Basic)</li>
+          <br>
+        </ul>
+      </div>
+
+      <!-- Technical Areas -->
+      <div class="swiper-slide skill-card">
+        <h3>🌐 Technical Areas</h3>
+        <ul class="skill-list">
+          <li>Web Development</li>
+          <li>Basic Networking</li>
+          <br>
+          <br>
+          <br>
+          <br>
+          <br>
+        </ul>
+      </div>
+
+      <!-- Tools -->
+      <div class="swiper-slide skill-card">
+        <h3>🛠 Tools</h3>
+        <ul class="skill-list">
+          <li>VS Code</li>
+          <li>Git & GitHub</li>
+          <li>Linux (Basic)</li>
+          <br>
+          <br>
+          <br>
+          <br>
+        </ul>
+      </div>
+
+      <!-- Soft Skills -->
+      <div class="swiper-slide skill-card">
+        <h3>🤝 Soft Skills</h3>
+        <ul class="skill-list">
+          <li>Teamwork</li>
+          <li>Communication</li>
+          <li>Problem-Solving</li>
+          <br>
+          <br>
+          <br>
+          <br>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Pagination -->
+    <div class="swiper-pagination"></div>
+
+    <!-- Navigation Buttons -->
+    <div class="swiper-button-prev skills-prev"></div>
+    <div class="swiper-button-next skills-next"></div>
+  </div>
+</section>
+
+
+<section class="projects" id="projects">
+  <h2>Projects</h2>
+
+  <div class="projects-carousel">
+    <!-- PREV BUTTON -->
+    <button class="carousel-btn prev">‹</button>
+
+    <!-- TRACK -->
+    <div class="projects-track">
+
+      <!-- PROJECT 1 -->
+      <div class="project-slide">
+        <div class="project-card">
+          <img src="images/empowerment-tech.png" alt="Empowerment Technologies Website">
+
+          <div class="project-content">
+            <h3>Empowerment Technologies Informational Website</h3>
+
+            <p class="project-description">
+              A simple informational website created during Grade 11 for the subject
+              <strong>Empowerment Technologies</strong>. The site explains the importance
+              of empowerment technologies and displays group member information using
+              basic HTML structure.
+            </p>
+
+            <p class="paragraph"><strong>Role & Contributions:</strong></p>
+            <ul>
+              <li>Designed and coded the entire website</li>
+              <li>Organized and wrote all content</li>
+              <li>Added images and formatted text manually</li>
+              <li>Coded using only Notepad with no external tools</li>
+            </ul>
+
+            <p class="tools">
+              <strong>Tools/Languages Used:</strong> HTML (Basic), Notepad
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 2 -->
+      <div class="project-slide">
+        <div class="project-card">
+          <img src="images/portfolio-updated.png" alt="Updated Portfolio Website">
+
+          <div class="project-content">
+            <h3>Personal Portfolio Website (College)</h3>
+
+            <p class="project-description">
+              This personal portfolio website was created as a project for our Living in the IT Era subject during my 1st year, 2nd semester. The website focuses on presenting my personal hobbies while applying basic web design principles. It demonstrates my early experience in organizing content, structuring layouts, and using visual elements to communicate information effectively.
+            </p>
+
+            <p class="paragraph"><strong>Role & Contributions:</strong></p>
+            <ul>
+              <li>Designed and developed the website layout</li>
+              <li>Created content focused on my personal hobbies</li>
+              <li>Organized sections such as Home, About, Hobbies, and Contact</li>
+              <li>Applied basic design improvements to enhance readability and visual appeal</li>
+            </ul>
+
+            <p class="tools">
+              <strong>Tools/Languages Used:</strong> HTML, CSS, Visual Studio Code, GitHub
+            </p>
+
+            <a href="https://pearl2523.github.io/pearlannefollero/" target="_blank" class="btn">
+              View Project
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- NEXT BUTTON -->
+    <button class="carousel-btn next">›</button>
+  </div>
+</section>
+
+<section id="contact" class="contact-section">
+  <h2 class="contact-title">Contact Me</h2>
+
+  <div class="contact-container">
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="footer-section">
+  <div class="footer-content">
+    <div class="footer-social">
+      <a href="mailto:pearlannefollero25@gmail.com" target="_blank">
+        <img src="images/gmail.png" alt="Email">
+      </a>
+
+      <a href="https://github.com/pearl2523" target="_blank">
+        <img src="images/github.png" alt="GitHub">
+      </a>
+
+      <a href="https://www.facebook.com/pearl.follero.2024/" target="_blank">
+        <img src="images/facebook.png" alt="Facebook">
+      </a>
+
+      <a href="https://www.instagram.com/hwxanne?igsh=MTJsd3A4Mng0ZHQzNQ==" target="_blank">
+        <img src="images/instagram.png" alt="Instagram">
+      </a>
+    </div>
+  </div>
+</footer>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
